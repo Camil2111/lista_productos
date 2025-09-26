@@ -1,0 +1,33 @@
+h1 {
+    text-align: center;
+    color: darkblue;
+    margin: 8px 0;
+}
+
+.input-row {
+    display: flex;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+input {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    margin: 4px 0;
+}

@@ -1,0 +1,17 @@
+<h1>{{ titulo | uppercase }}</h1>
+<p>Fecha: {{ fechaHoy | date:'fullDate' }}</p>
+
+<button (click)="mostrarLista = !mostrarLista">
+  {{ mostrarLista ? 'Ocultar lista' : 'Mostrar lista' }}
+</button>
+
+<div class="input-row">
+  <input [(ngModel)]="nuevoProducto" placeholder="Nuevo producto">
+  <button (click)="agregarProducto()">Agregar</button>
+</div>
+
+<ul *ngIf="mostrarLista">
+  <li *ngFor="let producto of productos" style="list-style: none;">
+    <app-producto-card [nombre]="producto"></app-producto-card>
+  </li>
+</ul>
